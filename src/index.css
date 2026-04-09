@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 33% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    --primary: 210 75% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 155 45% 45%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 210 25% 95%;
+    --muted-foreground: 215 15% 50%;
+
+    --accent: 155 35% 92%;
+    --accent-foreground: 155 45% 25%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 90%;
+    --input: 210 20% 90%;
+    --ring: 210 75% 45%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 215 25% 30%;
+    --sidebar-primary: 210 75% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 30% 95%;
+    --sidebar-accent-foreground: 210 75% 35%;
+    --sidebar-border: 210 20% 92%;
+    --sidebar-ring: 210 75% 45%;
+
+    --health-blue: 210 75% 45%;
+    --health-green: 155 45% 45%;
+    --health-teal: 180 50% 40%;
+    --health-light-blue: 210 60% 96%;
+    --health-light-green: 155 40% 94%;
+    --health-orange: 30 85% 55%;
+    --health-red: 0 72% 55%;
+    --health-purple: 270 50% 55%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(210 75% 45%), hsl(180 50% 40%));
+    --gradient-secondary: linear-gradient(135deg, hsl(155 45% 45%), hsl(180 50% 40%));
+    --gradient-hero: linear-gradient(135deg, hsl(210 75% 45%), hsl(155 45% 45%));
+
+    --shadow-card: 0 1px 3px 0 hsl(210 20% 50% / 0.08), 0 1px 2px -1px hsl(210 20% 50% / 0.08);
+    --shadow-elevated: 0 4px 12px 0 hsl(210 20% 50% / 0.12), 0 2px 4px -2px hsl(210 20% 50% / 0.08);
+
+    --font-display: 'Plus Jakarta Sans', sans-serif;
+    --font-body: 'Inter', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+  .gradient-secondary {
+    background: var(--gradient-secondary);
+  }
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+}
